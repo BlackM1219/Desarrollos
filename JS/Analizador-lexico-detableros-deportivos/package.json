@@ -1,0 +1,23 @@
+{
+  "name": "analisador-lexico",
+  "version": "1.0.0",
+  "description": "Proyecto TourneyJS - Analizador léxico y visualizador de torneos",
+  "main": "src/ui.js",
+  "scripts": {
+    "start": "live-server public --no-browser",
+    "test": "jest"
+  },
+  "type": "module",
+  "keywords": [
+    "lexer",
+    "parser",
+    "tourney",
+    "javascript"
+  ],
+  "author": "Angel",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "live-server": "^1.2.2"
+  }
+}

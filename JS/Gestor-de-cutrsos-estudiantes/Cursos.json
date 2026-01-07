@@ -1,0 +1,44 @@
+[
+  {
+    "codigo": 12,
+    "nombre": "IPC1",
+    "creditos": 10,
+    "codigo_profesor": "Juan"
+  },
+  {
+    "codigo": 24,
+    "nombre": "IPC2",
+    "creditos": 5,
+    "codigo_profesor": "Maria"
+  },
+  {
+    "codigo": 17,
+    "nombre": "Área Social Humanística 1",
+    "creditos": 3,
+    "codigo_profesor": "Juan"
+  },
+  {
+    "codigo": 101,
+    "nombre": "Área Matemática Básica 1",
+    "creditos": 9,
+    "codigo_profesor": "man-1"
+  },
+  {
+    "codigo": 5,
+    "nombre": "Técnicas de Estudio e Investigación",
+    "creditos": 3,
+    "codigo_profesor": "man-1"
+  },
+  {
+    "codigo": 39,
+    "nombre": "Deportes 1",
+    "creditos": 2,
+    "codigo_profesor": "man"
+  },
+  {
+    "codigo": 6,
+    "nombre": "Idioma Técnico 1",
+    "creditos": 3,
+    "codigo_profesor": "man"
+  }
+]

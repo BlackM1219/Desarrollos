@@ -1,0 +1,116 @@
+@startuml
+skinparam classAttributeIconSize 0
+class Practica1 {
+  - main(args)
+}
+
+class Controller {
+  - listaProductos: ArrayList<Productos>
+  + Controller(Modelo, ventanaProducto)
+  + guardarProducto(producto: Productos)
+  + getListaProductos(): ArrayList<Productos>
+  + setListaProductos(listaProductos: ArrayList<Productos>)
+  + getProducto(codigo: String): Productos
+}
+
+class Modelo {
+  - listaProductos: ArrayList<Productos>
+  + Modelo()
+  + guardarProducto(producto: Productos)
+  + getListaProductos(): ArrayList<Productos>
+  + setListaProductos(listaProductos: ArrayList<Productos>)
+  + getProducto(codigo: String): Productos
+}
+
+class Productos {
+  - codigo: String
+  - nombre: String
+  - material: String
+  - color: String
+  + Productos()
+  + getCode(): String
+  + getName(): String
+  + getMaterial(): String
+  + getColor(): String
+}
+
+class ventanaProducto extends javax.swing.JFrame {
+  + ventanaProducto()
+  - initComponents()
+  - cargarProductoActionPerformed(evt: java.awt.event.ActionEvent)
+  + main(args: String[])
+  
+  
+  - jScrollPane1: javax.swing.JScrollPane
+  + tablaProducto: javax.swing.JTable
+  + cargarProducto: javax.swing.JButton
+  + actualizar: javax.swing.JButton
+  - jLabel1: javax.swing.JLabel
+}
+
+
+class ventanaProducir extends javax.swing.JFrame {
+  + ventanaProducir()
+  - initComponents()
+  + main(args: String[])
+  
+  
+  + campoCodigo: javax.swing.JTextField
+  + campoCantidad: javax.swing.JTextField
+  + generar: javax.swing.JButton
+  - jLabel1: javax.swing.JLabel
+  - jLabel2: javax.swing.JLabel
+}
+
+class Trabajo {
+  + Trabajo()
+}
+class Resultados extends javax.swing.JFrame {
+  + Resultados()
+  - initComponents()
+  + main(args: String[])
+  
+  
+  + resultadoProducto: javax.swing.JLabel
+  + resultadoNombre: javax.swing.JLabel
+  + resultadoColor: javax.swing.JLabel
+  + resultadoMaterial: javax.swing.JLabel
+  + resultadoCantidad: javax.swing.JLabel
+  + resultadoCostoTotal: javax.swing.JLabel
+  + costoUnidad: javax.swing.JLabel
+  + tiempoTotal: javax.swing.JLabel
+  + tiempoUnidad: javax.swing.JLabel
+  + regresarCarga: javax.swing.JButton
+  - jLabel1: javax.swing.JLabel
+  - jPanel1: javax.swing.JPanel
+
+ 
+  - regresarCargaActionPerformed(evt: java.awt.event.ActionEvent)
+}
+
+class Trabajo extends javax.swing.JFrame {
+  + Trabajo()
+  - initComponents()
+  + main(args: String[])
+  
+    + jLabel1: javax.swing.JLabel
+  + jLabel2: javax.swing.JLabel
+  + jLabel3: javax.swing.JLabel
+  + jLabel4: javax.swing.JLabel
+  + barraEnsamblaje: javax.swing.JProgressBar
+  + barraPintura: javax.swing.JProgressBar
+  + barraEmpaque: javax.swing.JProgressBar
+  + labelProductos: javax.swing.JLabel
+  + labelTiempo: javax.swing.JLabel
+  + porcentajeEnsamble: javax.swing.JLabel
+  + porcentajePintura: javax.swing.JLabel
+  + porcentajeEmpaque: javax.swing.JLabel
+ 
+}
+
+Practica1 --> Controller
+Controller --> Modelo
+Controller --> ventanaProducto
+Modelo "1" --* "0..*" Productos
+
+@enduml

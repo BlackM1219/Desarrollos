@@ -1,0 +1,30 @@
+[
+  {
+    "codigo": "juan-2",
+    "nombre": "Juan",
+    "correo": "juan@example.com",
+    "genero": "m",
+    "contraseña": "1234"
+  },
+  {
+    "codigo": "juan-1",
+    "nombre": "Maria",
+    "correo": "maria@example.com",
+    "genero": "f",
+    "contraseña": "1234"
+  },
+  {
+    "codigo": "man-1",
+    "nombre": "Guillermo Peitzner",
+    "correo": "g@gmail.com",
+    "genero": "m",
+    "contraseña": "1234"
+},
+{
+    "codigo": "ECYSP-002",
+    "nombre": "Ingrid Pérez",
+    "correo": "c@gmail.com",
+    "genero": "f",
+    "contraseña": "1234"
+}
+]

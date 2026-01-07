@@ -1,0 +1,16 @@
+[
+  {
+    "carnet": "123",
+    "nombre": "Juan",
+    "correo": "juan@example.com",
+    "genero": "Masculino",
+    "contraseña": "1234"
+  },
+  {
+    "carnet": "124",
+    "nombre": "María",
+    "correo": "maria@example.com",
+    "genero": "Femenino",
+    "contraseña": "5678"
+  }
+]
